@@ -1,0 +1,13 @@
+# Ignore rustfs mount during dev
+data
+
+# Duplicate migration files that belong in src/backend/alembic/versions/
+*.py
+
+# Environment files (may contain secrets)
+.env
+.env.*
+!.env.example
+!.env.test
+
+src/cli/nuitka-crash-report.xml
